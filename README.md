@@ -32,9 +32,6 @@ Pipeline CI/CD para uma API em C#: testes automatizados, imagem Docker publicada
 ## 🎓 Formação e conhecimentos
 
 - Graduação em Gestão da Tecnologia da Informação (cursando)
-- Fundamentos de Banco de Dados
-- Gestão de Sistemas Operacionais
-- Organização, montagem e manutenção básica de computadores
 - Inglês para computação (nível básico)
 
 ## 📚 Em estudo
