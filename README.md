@@ -7,8 +7,10 @@ Busco **estágio ou vaga de nível inicial** em **suporte técnico, infraestrutu
 
 ---
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
+**[helpdesk-chamados](https://github.com/du-dusnt/helpdesk-chamados)** Sistema de chamados de suporte (helpdesk) em C#: API para abrir e consultar chamados, testes com xUnit, imagem Docker publicada no GitHub Container Registry e pipeline de CI/CD com GitHub Actions.
 
+---
 **[devops-pipeline-csharp](https://github.com/du-dusnt/devops-pipeline-csharp)**
 Pipeline CI/CD para uma API em C#: testes automatizados, imagem Docker publicada no GitHub Container Registry via GitHub Actions e monitoramento com Prometheus e Grafana, executado em VM Linux (Ubuntu).
 
